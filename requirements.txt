@@ -1,0 +1,24 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+sentence-transformers
+python-dotenv
+pypdf
+python-docx
+
+
+
+What is leave policy?”
+“Summarize sales performance”
+“Explain API authentication”
+“Give insights from customer data”
+What do the bar charts represent?
+What is the total revenue?
+
+
+
+Give insights from customer data
+ Explain API authentication
+  give insights from data policy
